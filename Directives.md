@@ -1,5 +1,5 @@
 Supported directives:
-
+```
 name    START   abs_expr
         END     expr
 
@@ -16,3 +16,4 @@ name    CSECT
 name    EQU     expr
 
         RESx    abs_expr
+```
