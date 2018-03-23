@@ -1,4 +1,3 @@
-# Getting started with the simulator
 ## Starting the simulator
 SicTools simulator can be started either by simply launching sictools.jar or via the command line:
 
