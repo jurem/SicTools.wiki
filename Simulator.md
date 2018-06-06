@@ -63,3 +63,9 @@ It can be configured in _SicTools -> Settings -> Graphical screen_, but default 
     * color: (R, G, B) * amp
 
 _More examples are available at [SicDemos/graph-screen](https://github.com/jurem/SicDemos/tree/master/graph-screen)._
+
+## Keyboard input
+The Keyboard can be opened by navigating to *View > Keyboard*.  
+
+Whenever a key is pressed (note that the Keyboard has to be focused), the key's character value is stored to a predefined location in the memory (default `0xC000`).  
+In a SIC program that is utilising the Keyboard, the program should clear the memory location where character values are stored after they are read.
